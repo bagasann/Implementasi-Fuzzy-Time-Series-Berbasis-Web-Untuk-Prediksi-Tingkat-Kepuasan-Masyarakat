@@ -1,0 +1,444 @@
+/* General Body and Main Content */
+body {
+    background: #f4f6fa;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.main-content {
+    margin-left: 220px;
+    padding: 36px 36px 36px 36px;
+    transition: margin-left 0.3s ease;
+}
+
+/* Page Header (for survey_data.php) */
+.page-header {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+    border: 1px solid #e3eafc;
+}
+
+.page-header h1 {
+    margin: 0 0 10px 0;
+    color: #357ae8;
+    font-size: 1.8em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.page-header p {
+    margin: 0;
+    color: #666;
+    font-size: 0.95em;
+}
+
+/* --- Filter and Download Section --- */
+.filter-group-container {
+    display: flex;
+    flex-direction: column; /* Stack filter and download boxes vertically */
+    gap: 20px; /* Space between the two boxes */
+    margin-bottom: 20px; /* Space below this entire section */
+}
+
+.filter-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid #e3eafc;
+}
+
+.filter-label-text {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px; /* Space below the label text */
+    font-size: 1.1em;
+}
+
+.filter-form-inline {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to next line */
+    align-items: center; /* Vertically align items */
+    gap: 15px; /* Space between elements in the form */
+}
+
+.filter-form-inline label {
+    font-weight: 500;
+    white-space: nowrap; /* Prevent label from wrapping */
+    color: #555;
+}
+
+.filter-form-inline input[type="number"],
+.filter-form-inline select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    min-width: 80px;
+    flex-grow: 0; /* Don't force inputs to grow */
+}
+
+/* Specific button styles for the new layout */
+.filter-form-inline button {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap; /* Prevent button text from wrapping */
+    font-size: 1em;
+}
+
+.filter-form-inline .btn-primary { /* For Filter Data Survei button */
+    background: #357ae8;
+    color: #fff;
+}
+.filter-form-inline .btn-primary:hover {
+    background: #2563c7;
+    box-shadow: 0 4px 10px rgba(53, 122, 232, 0.2);
+}
+
+.filter-form-inline .btn-success { /* For Download Excel button */
+    background: #28a745;
+    color: #fff;
+}
+.filter-form-inline .btn-success:hover {
+    background: #218838;
+    box-shadow: 0 4px 10px rgba(40,167,69,0.2);
+}
+
+.filter-form-inline .btn-danger { /* For Download PDF button */
+    background: #dc3545;
+    color: #fff;
+}
+.filter-form-inline .btn-danger:hover {
+    background: #c82333;
+    box-shadow: 0 4px 10px rgba(220,53,69,0.2);
+}
+
+
+/* Dashboard Cards */
+.dashboard-cards {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+.dashboard-cards > div {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(53, 122, 232, 0.08);
+    border: 1px solid #e3eafc;
+    padding: 32px 0 24px 0;
+    min-width: 220px;
+    max-width: 340px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+}
+
+.dashboard-cards i {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: #357ae8;
+}
+
+.dashboard-cards div:nth-child(1) i { color: #357ae8; }
+.dashboard-cards div:nth-child(2) i { color: #28a745; }
+.dashboard-cards div:nth-child(3) i { color: #ff9800; }
+
+.dashboard-cards span {
+    font-size: 2em;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Antrian Table */
+.antrian-table {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    margin-bottom: 32px;
+    border: 1px solid #e3eafc;
+    padding: 20px;
+}
+
+.antrian-table h3 {
+    margin: 0 0 20px 0;
+    color: #285bb5;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.antrian-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.antrian-table th, .antrian-table td {
+    padding: 12px 8px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.antrian-table th {
+    background: #2563c7;
+    color: #fff;
+    font-weight: bold;
+}
+
+.antrian-table tr:nth-child(even) {
+    background: #f4f6fa;
+}
+
+.antrian-table td .btn {
+    padding: 7px 18px;
+    border-radius: 6px;
+    font-size: 1em;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.antrian-table td .btn-success {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    box-shadow: 0 2px 8px rgba(40,167,69,0.08);
+}
+
+.antrian-table td .btn-success:hover {
+    background: #218838;
+}
+
+.antrian-table td .fa-check {
+    color: #28a745;
+}
+
+.antrian-table td .fa-clock {
+    color: #ffc107;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #357ae8;
+    color: #fff;
+    min-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.06);
+    z-index: 1000;
+}
+
+.sidebar-logo {
+    text-align: center;
+    padding: 24px 0 12px 0;
+    background: #357ae8;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav ul li {
+    margin: 0;
+}
+
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 24px;
+    font-size: 1.08em;
+    transition: background 0.2s, border-left 0.2s;
+    border-left: 4px solid transparent;
+}
+
+.sidebar nav ul li a.active {
+    background: #285bb5;
+    font-weight: bold;
+    border-left: 4px solid #ffc107;
+}
+
+.sidebar nav ul li a:hover {
+    background: #285bb5;
+}
+
+.sidebar i {
+    font-size: 1.2em;
+}
+
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    text-align: center;
+    border: 1px solid #e3eafc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stat-card h3 {
+    margin: 0 0 10px 0;
+    color: #357ae8;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.stat-card .value {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #357ae8;
+    margin-top: 5px;
+}
+
+.stat-card .grade {
+    font-size: 2.8em;
+    font-weight: bold;
+    color: #ffc107;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+/* IKM Table */
+.ikm-table {
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #e3eafc;
+}
+
+.ikm-table th {
+    background: #357ae8;
+    color: #fff;
+    font-weight: bold;
+    text-align: left;
+    padding: 12px 15px;
+}
+
+.ikm-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.ikm-table tr:last-child td {
+    border-bottom: none;
+}
+
+.ikm-table tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.ikm-table .center {
+    text-align: center;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+    .main-content {
+        margin-left: 0;
+        padding: 18px 2vw;
+    }
+    .dashboard-cards {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Responsive Adjustments for Filter and Download */
+    .filter-form-inline {
+        flex-direction: column; /* Stack elements vertically */
+        align-items: stretch; /* Stretch items to full width */
+    }
+
+    .filter-form-inline label {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 5px; /* Add small space below label */
+    }
+
+    .filter-form-inline input,
+    .filter-form-inline select,
+    .filter-form-inline button {
+        width: 100%; /* Full width for inputs, selects, and buttons */
+        box-sizing: border-box; /* Include padding/border in width */
+    }
+
+    .filter-label-text {
+        text-align: center; /* Center the "Filter Data" / "Download Data" label */
+        margin-bottom: 10px; /* Adjust margin for mobile */
+    }
+}
+
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+        box-shadow: none;
+        padding-bottom: 10px;
+    }
+    .sidebar nav ul {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+    .sidebar nav ul li {
+        flex: 1;
+        min-width: 120px;
+        text-align: center;
+    }
+    .sidebar nav ul li a {
+        justify-content: center;
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 0.9em;
+    }
+    .sidebar nav ul li a i {
+        font-size: 1.5em;
+    }
+    .sidebar-logo {
+        padding: 15px 0;
+    }
+}
